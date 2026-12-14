@@ -160,6 +160,11 @@ main { max-width: 920px; margin: 0 auto; padding: 0 24px; }
 .doc h2:first-of-type { border-top: none; padding-top: 0; }
 .doc p, .doc li { color: var(--ink-soft); font-size: 15px; }
 .doc ul { padding-left: 1.3em; }
+.doc .table-wrap { overflow-x: auto; margin: 0 0 16px; }
+.doc table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.doc th, .doc td { border: 1px solid var(--line, #ddd); padding: 6px 8px; text-align: left; vertical-align: top; color: var(--ink-soft); }
+.doc td:first-child { white-space: nowrap; }
+.doc th { background: rgba(0, 0, 0, 0.04); font-weight: 600; }
 
 .contact-card {
   border: 1px solid var(--line);
